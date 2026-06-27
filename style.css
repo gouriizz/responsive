@@ -1,0 +1,61 @@
+@font-face{
+    font-family: eternal;
+    src: url(./eternalo.zip);
+}
+@font-face{
+    font-family: batman;
+    src: url(./batman_forever.zip);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+}
+
+html, 
+body{
+    background-color: black;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 70px;
+}
+
+.nav1{
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background-color: red;
+    width: 300px;
+}
+.nav1 img{
+    height: 45px;
+}
+.nav1 h4{
+    font-family: monospace;
+    font-size: 20px;
+    font-weight: 100;
+    font-family: eternal;
+}
+
+.nav2{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav2 h4{
+    font-family: monospace;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: batman;
+}
+.nav2 img{
+    height: 25px;
+    border-radius: 50%;
+    width: 25px;
+}
